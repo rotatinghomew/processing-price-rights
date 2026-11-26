@@ -9,6 +9,28 @@
     "used_indices": [
       "GI-1"
     ],
-    "booked_floor_shortage_kg": 30
+    "booked_floor_shortage_kg": 30,
+    "sealed": {
+      "base_amount": "291.40",
+      "index_amount": "128.59",
+      "floor_amount": "3.90",
+      "floor_shortage_kg": 30,
+      "pending_work": [],
+      "index_records": [
+        "GI-1"
+      ],
+      "lines": [
+        {
+          "record": "PB20",
+          "kg": 470,
+          "right": "L1",
+          "base_amount": "291.40",
+          "index_amount": "128.59",
+          "index_record": "GI-1",
+          "index_status": "provisional",
+          "status": "priced"
+        }
+      ]
+    }
   }
 }
