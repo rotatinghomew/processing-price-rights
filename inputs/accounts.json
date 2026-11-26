@@ -1,0 +1,14 @@
+{
+  "closing": {
+    "id": "A202611-X",
+    "month": "2026-11",
+    "signed_at": "2026-12-02T10:00:00+08:00",
+    "work": [
+      "PB20"
+    ],
+    "used_indices": [
+      "GI-1"
+    ],
+    "booked_floor_shortage_kg": 30
+  }
+}

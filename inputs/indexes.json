@@ -1,0 +1,30 @@
+[
+  {
+    "id": "GI-1",
+    "region": "E",
+    "month": "2026-11",
+    "component": "energy",
+    "value": "3.42",
+    "release": "2026-11-29T16:00:00+08:00",
+    "final": false
+  },
+  {
+    "id": "GI-2",
+    "region": "E",
+    "month": "2026-11",
+    "component": "energy",
+    "value": "3.19",
+    "release": "2026-12-03T15:20:00+08:00",
+    "replaces": "GI-1",
+    "final": true
+  },
+  {
+    "id": "GI-3",
+    "region": "N",
+    "month": "2026-11",
+    "component": "energy",
+    "value": "4.08",
+    "release": "2026-12-03T16:08:00+08:00",
+    "final": true
+  }
+]

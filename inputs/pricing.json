@@ -1,0 +1,60 @@
+{
+  "contract": "ZM-13",
+  "customer": "ORG-X",
+  "currency": "CNY",
+  "plats": [
+    {
+      "site": "X1",
+      "region": "E",
+      "floor_kg": 500
+    },
+    {
+      "site": "X2",
+      "region": "N",
+      "floor_kg": 0
+    }
+  ],
+  "floor_owner": "site",
+  "floor_charge_per_kg": "0.13",
+  "locked_base_per_kg": "0.62",
+  "index_factor": "0.08",
+  "settlement_period": "month",
+  "periods": [
+    "2026-11",
+    "2026-12"
+  ],
+  "fallback": {
+    "N": {
+      "region": "E",
+      "provisional": true
+    },
+    "E": null
+  },
+  "rights": [
+    {
+      "id": "L1",
+      "site": "X1",
+      "max_kg": 900,
+      "month": "2026-11",
+      "quote_limit": "2026-11-19T09:00:00+08:00"
+    },
+    {
+      "id": "L2",
+      "site": "X2",
+      "max_kg": 300,
+      "month": "2026-11",
+      "quote_limit": "2026-11-19T09:00:00+08:00"
+    }
+  ],
+  "approved_transfer": {
+    "id": "XFER1",
+    "right": "L1",
+    "from": "X1",
+    "to": "X2",
+    "kg": 180,
+    "at": "2026-11-18T18:00:00+08:00"
+  },
+  "rework_chargeable": [
+    "customer_change"
+  ]
+}
